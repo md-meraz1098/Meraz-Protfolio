@@ -16,6 +16,13 @@ const projects = [
     tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
     href: "https://belivers-store.vercel.app",
   },
+  {
+    title: "আঁচ ও কাষ্ঠ — Fine Dining Restaurant",
+    description:
+      "A premium restaurant website in Bengali with an elegant menu showcase, a table reservation system, a photo gallery, and integrated Google Maps for the location.",
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
+    href: "https://reataurant-site.vercel.app",
+  },
 ];
 
 export default function Projects() {
@@ -31,7 +38,7 @@ export default function Projects() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, i) => (
             <Reveal key={project.title} delay={i * 0.12}>
               <a
