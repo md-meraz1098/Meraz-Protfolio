@@ -23,6 +23,13 @@ const projects = [
     tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
     href: "https://reataurant-site.vercel.app",
   },
+  {
+    title: "Multi-Vendor Marketplace",
+    description:
+      "A full-featured multi-vendor marketplace platform where sellers can list products and customers can browse, favorite, and contact sellers directly via WhatsApp. Features seller/customer authentication, a product management dashboard, and email-based password reset.",
+    tech: ["Next.js", "React", "Tailwind CSS", "MongoDB", "Mongoose", "Resend"],
+    href: "https://marketplace-qub900.vercel.app",
+  },
 ];
 
 export default function Projects() {
@@ -38,7 +45,7 @@ export default function Projects() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6">
           {projects.map((project, i) => (
             <Reveal key={project.title} delay={i * 0.12}>
               <a
