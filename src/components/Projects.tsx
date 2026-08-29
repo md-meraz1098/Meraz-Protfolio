@@ -30,6 +30,13 @@ const projects = [
     tech: ["Next.js", "React", "Tailwind CSS", "MongoDB", "Mongoose", "Resend"],
     href: "https://marketplace-qub900.vercel.app",
   },
+  {
+    title: "ONE 7 | Exclusive Attar",
+    description:
+      "A luxury attar e-commerce website featuring hand-blended fragrances, a product collection, shopping cart, and bKash payment integration.",
+    tech: ["Next.js", "React", "Tailwind CSS", "MongoDB", "Resend"],
+    href: "https://perfium-tan.vercel.app",
+  },
 ];
 
 export default function Projects() {
